@@ -1,0 +1,2 @@
+# Speech_Analysis-Sampling-Quantization-Encoding-Convolution-Correlations-DFT-STFT-DCT-
+This repository contains clean and efficient Python implementations of core digital signal processing (DSP) concepts used in speech, audio, and image analysis, including: Digitization of speech, DFT, DCT, etc. Each module is self-contained and documented, making this repo ideal for students, esearchers,DSP learners and ML/audio/image practitioners.
